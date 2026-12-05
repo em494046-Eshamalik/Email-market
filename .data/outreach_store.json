@@ -1,0 +1,251 @@
+{
+  "account": {
+    "email": "founder@growthlab.io (Preview Mode)",
+    "accessToken": "mock_test_token_1793264160284",
+    "refreshToken": null,
+    "expiryDate": null,
+    "isConnected": true,
+    "isTestMode": true,
+    "lastConnected": "2026-10-29T08:56:00.695Z"
+  },
+  "contacts": [
+    {
+      "email": "sarah.jenkins@apexcloud.io",
+      "contactName": "Sarah Jenkins",
+      "businessName": "Apex Cloud Solutions",
+      "customFields": {
+        "Industry": "SaaS",
+        "Role": "VP of Operations"
+      },
+      "isValid": true,
+      "isDuplicate": false,
+      "status": "IDLE",
+      "id": "c_ayz5vxd1",
+      "createdAt": "2026-12-05T06:25:59.252Z",
+      "updatedAt": "2026-12-05T06:26:02.187Z"
+    },
+    {
+      "email": "marcus.v@vanguardlogistics.com",
+      "contactName": "Marcus Vance",
+      "businessName": "Vanguard Logistics",
+      "customFields": {
+        "Industry": "Supply Chain",
+        "Role": "Head of Growth"
+      },
+      "isValid": true,
+      "isDuplicate": false,
+      "status": "IDLE",
+      "id": "c_5rentowk",
+      "createdAt": "2026-12-05T06:25:59.252Z",
+      "updatedAt": "2026-12-05T06:26:02.187Z"
+    },
+    {
+      "email": "elena@fintechpulse.co",
+      "contactName": "Elena Rostova",
+      "businessName": "FinTech Pulse",
+      "customFields": {
+        "Industry": "Financial Services",
+        "Role": "CEO"
+      },
+      "isValid": true,
+      "isDuplicate": false,
+      "status": "IDLE",
+      "id": "c_twcn9tao",
+      "createdAt": "2026-12-05T06:25:59.252Z",
+      "updatedAt": "2026-12-05T06:26:02.187Z"
+    },
+    {
+      "email": "david.chen@nexusbiolabs.com",
+      "contactName": "David Chen",
+      "businessName": "Nexus BioLabs",
+      "customFields": {
+        "Industry": "Biotechnology",
+        "Role": "Director of Strategy"
+      },
+      "isValid": true,
+      "isDuplicate": false,
+      "status": "IDLE",
+      "id": "c_sgqgxd92",
+      "createdAt": "2026-12-05T06:25:59.252Z",
+      "updatedAt": "2026-12-05T06:26:02.187Z"
+    },
+    {
+      "email": "rachel@summitdigital.agency",
+      "contactName": "Rachel Adams",
+      "businessName": "Summit Digital",
+      "customFields": {
+        "Industry": "Marketing Agency",
+        "Role": "Founder & Creative Director"
+      },
+      "isValid": true,
+      "isDuplicate": false,
+      "status": "IDLE",
+      "id": "c_acr0bswu",
+      "createdAt": "2026-12-05T06:25:59.252Z",
+      "updatedAt": "2026-12-05T06:26:02.187Z"
+    },
+    {
+      "email": "carlos.g@elevatemedia.net",
+      "contactName": "Carlos Gomez",
+      "businessName": "Elevate Media",
+      "customFields": {
+        "Industry": "Media & Publishing",
+        "Role": "Managing Partner"
+      },
+      "isValid": true,
+      "isDuplicate": false,
+      "status": "IDLE",
+      "id": "c_5frg2wjs",
+      "createdAt": "2026-12-05T06:25:59.252Z",
+      "updatedAt": "2026-12-05T06:26:02.187Z"
+    }
+  ],
+  "sentEmails": [
+    {
+      "recipientEmail": "founder@growthlab.io (Preview Mode)",
+      "contactName": "Sarah Jenkins",
+      "businessName": "Apex Cloud Solutions",
+      "subject": "[TEST PREVIEW] Quick question regarding Apex Cloud Solutions",
+      "body": "Hi Sarah Jenkins, would love to connect about Apex Cloud Solutions.",
+      "status": "TEST",
+      "id": "s_szd6qj5d",
+      "sentAt": "2026-10-29T08:56:10.777Z"
+    },
+    {
+      "contactId": "c_g15ycd5i",
+      "recipientEmail": "sarah.jenkins@apexcloud.io",
+      "contactName": "Sarah Jenkins",
+      "businessName": "Apex Cloud Solutions",
+      "subject": "Growth partnership for Apex Cloud Solutions",
+      "body": "Hi Sarah Jenkins,\n\nNoticed Apex Cloud Solutions and wanted to share our framework.\n\nBest,\nAlex",
+      "messageId": "<mock-n24gzeycix@mail.gmail.com>",
+      "threadId": "mock_thread_n24gzeycix",
+      "status": "SENT",
+      "id": "s_f3n180tb",
+      "sentAt": "2026-10-29T08:56:12.539Z"
+    },
+    {
+      "contactId": "c_ruig83ci",
+      "recipientEmail": "marcus.v@vanguardlogistics.com",
+      "contactName": "Marcus Vance",
+      "businessName": "Vanguard Logistics",
+      "subject": "Growth partnership for Vanguard Logistics",
+      "body": "Hi Marcus Vance,\n\nNoticed Vanguard Logistics and wanted to share our framework.\n\nBest,\nAlex",
+      "messageId": "<mock-d4s7ljkq3u@mail.gmail.com>",
+      "threadId": "mock_thread_d4s7ljkq3u",
+      "status": "SENT",
+      "id": "s_wtdhmfzu",
+      "sentAt": "2026-10-29T08:56:13.963Z"
+    },
+    {
+      "contactId": "c_e0v353x1",
+      "recipientEmail": "elena@fintechpulse.co",
+      "contactName": "Elena Rostova",
+      "businessName": "FinTech Pulse",
+      "subject": "Growth partnership for FinTech Pulse",
+      "body": "Hi Elena Rostova,\n\nNoticed FinTech Pulse and wanted to share our framework.\n\nBest,\nAlex",
+      "messageId": "<mock-3hl5id1pgg@mail.gmail.com>",
+      "threadId": "mock_thread_3hl5id1pgg",
+      "status": "SENT",
+      "id": "s_9vyg97va",
+      "sentAt": "2026-10-29T08:56:15.383Z"
+    },
+    {
+      "contactId": "c_dsijixww",
+      "recipientEmail": "david.chen@nexusbiolabs.com",
+      "contactName": "David Chen",
+      "businessName": "Nexus BioLabs",
+      "subject": "Growth partnership for Nexus BioLabs",
+      "body": "Hi David Chen,\n\nNoticed Nexus BioLabs and wanted to share our framework.\n\nBest,\nAlex",
+      "messageId": "<mock-n18ubvdjeg@mail.gmail.com>",
+      "threadId": "mock_thread_n18ubvdjeg",
+      "status": "SENT",
+      "id": "s_z091d8m6",
+      "sentAt": "2026-10-29T08:56:16.811Z"
+    },
+    {
+      "contactId": "c_k4y06lsw",
+      "recipientEmail": "rachel@summitdigital.agency",
+      "contactName": "Rachel Adams",
+      "businessName": "Summit Digital",
+      "subject": "Growth partnership for Summit Digital",
+      "body": "Hi Rachel Adams,\n\nNoticed Summit Digital and wanted to share our framework.\n\nBest,\nAlex",
+      "messageId": "<mock-3g7a7b0yqr@mail.gmail.com>",
+      "threadId": "mock_thread_3g7a7b0yqr",
+      "status": "SENT",
+      "id": "s_elwe10wr",
+      "sentAt": "2026-10-29T08:56:18.238Z"
+    },
+    {
+      "contactId": "c_menbl7y5",
+      "recipientEmail": "carlos.g@elevatemedia.net",
+      "contactName": "Carlos Gomez",
+      "businessName": "Elevate Media",
+      "subject": "Growth partnership for Elevate Media",
+      "body": "Hi Carlos Gomez,\n\nNoticed Elevate Media and wanted to share our framework.\n\nBest,\nAlex",
+      "messageId": "<mock-6de8ktauey@mail.gmail.com>",
+      "threadId": "mock_thread_6de8ktauey",
+      "status": "SENT",
+      "id": "s_dsp3o23q",
+      "sentAt": "2026-10-29T08:56:19.663Z"
+    }
+  ],
+  "replies": [
+    {
+      "id": "mock_reply_1796451956001_1",
+      "threadId": "mock_thread_n18ubvdjeg",
+      "senderEmail": "david.chen@nexusbiolabs.com",
+      "senderName": "David Chen",
+      "subject": "Automatic reply: Out of office",
+      "snippet": "Hello, I am out of the office on annual leave until November 4th...",
+      "fullBody": "Hello, I am out of the office on annual leave until November 4th with limited access to email. For urgent inquiries, please contact sarah@company.com.",
+      "classification": "NEEDS_REVIEW",
+      "confidence": 0.94,
+      "reasoning": "Standard out of office auto-responder detected.",
+      "receivedAt": "2026-12-05T06:25:56.001Z",
+      "isRead": false
+    },
+    {
+      "id": "mock_reply_1796451955996_0",
+      "threadId": "mock_thread_3hl5id1pgg",
+      "senderEmail": "elena@fintechpulse.co",
+      "senderName": "Elena Rostova",
+      "subject": "Re: Quick question regarding growth",
+      "snippet": "Yes, we are actually looking to revamp our cold outreach system this quarter...",
+      "fullBody": "Hi! Thanks for reaching out. Yes, we are actually looking to revamp our cold outreach system this quarter. Could you send over a deck or let me know when you're free for a 15-minute call next Tuesday?",
+      "classification": "INTERESTED",
+      "confidence": 0.96,
+      "reasoning": "Prospect expressed active buying interest and requested a meeting call next Tuesday.",
+      "receivedAt": "2026-12-05T06:25:55.996Z",
+      "isRead": false
+    },
+    {
+      "id": "mock_reply_1793264183201_1",
+      "threadId": "mock_thread_d4s7ljkq3u",
+      "senderEmail": "marcus.v@vanguardlogistics.com",
+      "senderName": "Marcus Vance",
+      "subject": "Automatic reply: Out of office",
+      "snippet": "Hello, I am out of the office on annual leave until November 4th...",
+      "fullBody": "Hello, I am out of the office on annual leave until November 4th with limited access to email. For urgent inquiries, please contact sarah@company.com.",
+      "classification": "NEEDS_REVIEW",
+      "confidence": 0.94,
+      "reasoning": "Standard out of office auto-responder detected.",
+      "receivedAt": "2026-10-29T08:56:23.201Z",
+      "isRead": false
+    },
+    {
+      "id": "mock_reply_1793264183192_0",
+      "threadId": "mock_thread_n24gzeycix",
+      "senderEmail": "sarah.jenkins@apexcloud.io",
+      "senderName": "Sarah Jenkins",
+      "subject": "Re: Quick question regarding growth",
+      "snippet": "Yes, we are actually looking to revamp our cold outreach system this quarter...",
+      "fullBody": "Hi! Thanks for reaching out. Yes, we are actually looking to revamp our cold outreach system this quarter. Could you send over a deck or let me know when you're free for a 15-minute call next Tuesday?",
+      "classification": "INTERESTED",
+      "confidence": 0.96,
+      "reasoning": "Prospect expressed active buying interest and requested a meeting call next Tuesday.",
+      "receivedAt": "2026-10-29T08:56:23.195Z",
+      "isRead": false
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+// Prisma Schema for AI Email Outreach Tool
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Account {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  accessToken  String
+  refreshToken String?
+  expiryDate   BigInt?
+  scope        String?
+  isConnected  Boolean   @default(true)
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+}
+
+model Contact {
+  id           String      @id @default(cuid())
+  email        String
+  contactName  String?
+  businessName String?
+  customFields Json?       // dynamic extra columns detected from CSV/Excel
+  isValid      Boolean     @default(true)
+  status       String      @default("IDLE") // IDLE, SENT, FAILED, REPLIED
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime    @updatedAt
+  sentEmails   SentEmail[]
+
+  @@unique([email])
+  @@index([email])
+  @@index([status])
+}
+
+model SentEmail {
+  id             String    @id @default(cuid())
+  contactId      String?
+  recipientEmail String
+  contactName    String?
+  businessName   String?
+  subject        String
+  body           String
+  messageId      String?   // Gmail Message ID
+  threadId       String?   // Gmail Thread ID for tracking replies
+  status         String    @default("PENDING") // PENDING, SENT, FAILED, TEST
+  errorMessage   String?
+  sentAt         DateTime  @default(now())
+
+  contact        Contact?  @relation(fields: [contactId], references: [id], onDelete: SetNull)
+  replies        Reply[]
+
+  @@index([recipientEmail])
+  @@index([threadId])
+  @@index([status])
+}
+
+model Reply {
+  id             String     @id @default(cuid())
+  sentEmailId    String?
+  threadId       String
+  senderEmail    String
+  senderName     String?
+  subject        String
+  snippet        String
+  fullBody       String
+  classification String     @default("NEEDS_REVIEW") // INTERESTED, NOT_INTERESTED, NEEDS_REVIEW
+  confidence     Float?
+  reasoning      String?
+  isRead         Boolean    @default(false)
+  receivedAt     DateTime   @default(now())
+  createdAt      DateTime   @default(now())
+
+  sentEmail      SentEmail? @relation(fields: [sentEmailId], references: [id], onDelete: SetNull)
+
+  @@index([threadId])
+  @@index([classification])
+  @@index([isRead])
+}

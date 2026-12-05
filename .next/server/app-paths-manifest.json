@@ -1,0 +1,10 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/ai/polish/route": "app/api/ai/polish/route.js",
+  "/api/campaigns/check-replies/route": "app/api/campaigns/check-replies/route.js",
+  "/api/account/route": "app/api/account/route.js",
+  "/api/contacts/route": "app/api/contacts/route.js",
+  "/api/stats/route": "app/api/stats/route.js",
+  "/api/contacts/upload/route": "app/api/contacts/upload/route.js",
+  "/page": "app/page.js"
+}
